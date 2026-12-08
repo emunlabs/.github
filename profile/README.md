@@ -66,6 +66,4 @@ See our [security policy](https://github.com/emunlabs/.github/blob/main/SECURITY
 
 [emunlabs.com](https://emunlabs.com) &nbsp;·&nbsp; [hello@emunlabs.com](mailto:hello@emunlabs.com)
 
-**Emun** (אמון) is Hebrew for *trust*. Rearrange the letters and you get `enum`, a fixed set in which every value is accounted for.
-
 <sub>Emun Labs, Inc. · Austin, Texas</sub>
