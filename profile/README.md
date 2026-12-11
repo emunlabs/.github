@@ -8,7 +8,6 @@ Applied cryptography and AI security engineering in Austin, Texas.
 ## Public Repositories and Standards
 
 - **[chinwag](https://github.com/emunlabs/chinwag):** Local-first Rust tooling for cryptographic governance, signed agent messaging, file-scope leases, embedded repository memory, and RFC 9180 HPKE commit capsules in AI-assisted Git repositories (Apache-2.0).
-- **[SkillSpector](https://github.com/emunlabs/SkillSpector):** Security scanner for AI agent skills, checking Claude Code, Codex, and MCP skills for prompt injection, data exfiltration, and supply-chain risks before installation.
 - **[A.509 Agent PKIX Draft](https://chinwag.sh/a509/):** Companion IETF Internet-Draft (draft-spector-a509-agent-pkix-00) specifying cryptographic identity certificates for autonomous software agents.
 
 ## In This Organization
