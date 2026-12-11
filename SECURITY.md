@@ -1,24 +1,23 @@
 # Security Policy
 
-## Reporting a vulnerability
+## Production Status and Post-Quantum Migration
 
-Please report security vulnerabilities privately to **security@emunlabs.com**. Please do not open public GitHub issues or pull requests for security problems.
+Classical elliptic-curve primitives (ECC/BLS) in Chinwag are being replaced in response to the [NSA advisory on transitioning to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). Do not deploy Chinwag in production until the post-quantum migration is complete.
 
-To encrypt your report, use our OpenPGP key:
+## Reporting a Vulnerability
+
+Please report security vulnerabilities privately to **security@emunlabs.com** or via [emunlabs.com/contact](https://emunlabs.com/contact). Please do not open public GitHub issues or pull requests for security vulnerabilities.
+
+To encrypt your report, use our canonical OpenPGP key:
 
 - User ID: Emun Labs, Inc. <security@emunlabs.com>
-- Fingerprint: `B47E 9F58 829D A2E5 3E7F  8B74 3816 94AE 61AD 7421`
+- Fingerprint: `18F7 4765 1163 EC04 617B 0000 190A D562 6CDB 92A9`
 - Public key: [security-emunlabs-pubkey.asc](https://github.com/emunlabs/.github/blob/main/security-emunlabs-pubkey.asc)
-- Key type: Ed25519 (sign/certify) with a Curve25519 encryption subkey; expires 2028-10-27
-
-Please verify the fingerprint above before relying on the key. The key is not uploaded to any keyserver.
 
 ## Scope
 
-Applies to code and services in repositories under the github.com/emunlabs organization and Emun Labs, Inc.-operated services.
+Applies to repositories under the github.com/emunlabs organization and Emun Labs, Inc.-operated endpoints.
 
-## Response time
+## Response Time
 
-We'll acknowledge your report within 3 business days.
-
-Please include a description, affected component/version, steps to reproduce, and impact. We ask that you give us reasonable time to fix an issue before public disclosure.
+We aim to acknowledge reports within 48 hours. Please include a description of the issue, affected component, reproduction steps, and suggested mitigation, and allow reasonable time for a verified fix before public disclosure.

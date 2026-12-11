@@ -25,7 +25,7 @@ Look through the open issues for one you'd like to take. Comment on it before yo
 ### Make changes
 
 1. Members create a branch in the repo. Outside contributors fork it first, and only where the repo accepts outside contributions.
-2. Name branches `<type>/<short-description>`, for example `feat/artifact-upload`, `fix/manifest-hash` or `docs/delivery-overview`. If there's a tracker ID, include it, for example `ROG-1234-short-description`.
+2. Name branches `<type>/<short-description>`, for example `feat/artifact-upload`, `fix/manifest-hash` or `docs/delivery-overview`. If there's an issue number, include it in the branch name.
 3. Keep each change small and focused. Split unrelated work into separate PRs.
 4. Follow the technology rules: **the backend is Rust-first** (including Rust/WASM on Cloudflare Workers via `workers-rs`), and **TypeScript is only for the browser**. Any exception needs to be recorded and approved.
 5. Tests are required. New behavior needs tests, and a bug fix needs a test that reproduces the bug.
@@ -35,7 +35,7 @@ Look through the open issues for one you'd like to take. Comment on it before yo
 Use [Conventional Commits](https://www.conventionalcommits.org/) where you can (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
 
 - **Never commit secrets:** API keys, tokens, private keys, `.env` / `.dev.vars` files, credentials. Use the platform's secret store.
-- **Never commit real company data** from Rogue Machine (RM) or Emun: case files, evidence, testimony, personal data, customer or internal records. Use synthetic fixtures only.
+- **Never commit real customer, personal, or internal operational data.** Use synthetic fixtures only.
 - If something sensitive gets committed, report it right away. The secret gets rotated and purged from history; deleting it in a later commit isn't enough.
 
 ### Pull request
